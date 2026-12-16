@@ -2,12 +2,18 @@
 
 ## Sekarang
 - **Project:** Diyara Wiki
-- **Fase:** 1 — Artikel pertama (migrasi selesai di lokal, tinggal push & deploy GitHub Pages)
-- **Langkah terakhir:** Migrasi lengkap artikel `Setup Hermes Agent + 9Router + Telegram (Windows)` dari repo `panduan-hermes-9router-windows` ke `docs/ai-agent/setup-hermes-9router-windows.md` (`status: verified`), sanitasi email pribadi sesuai aturan keamanan `AGENTS.md`, lulus `mkdocs build --strict`, dan commit lokal.
-- **Next action:** Cek tampilan artikel Hermes di browser lokal (`http://127.0.0.1:8000/diyara-wiki/ai-agent/setup-hermes-9router-windows/`), lalu buat/hubungkan repo GitHub `diyarayaaa/diyara-wiki`, push `main`, dan deploy ke GitHub Pages.
+- **Fase:** 2 — Artikel 2 & 3 (siap mulai sesi berikutnya)
+- **Langkah terakhir:** Fase 1 selesai penuh — repo publik `https://github.com/diyarayaaa/diyara-wiki` dibuat, GitHub Actions deploy lulus dalam 17 detik, dan GitHub Pages resmi aktif di `https://diyarayaaa.github.io/diyara-wiki/`.
+- **Next action:** Pilih artikel pertama di Fase 2 untuk dipraktekkin & ditulis (`docs/konten/video-short-ai-gratis.md` atau `docs/os/install-ubuntu.md`).
 - **Blocker:** —
 
 ## Log sesi
+
+### 2026-12-17 00:25
+- Membuat repo publik `diyarayaaa/diyara-wiki` via `gh repo create` dan melakukan push branch `main`.
+- Workflow `.github/workflows/deploy.yml` berjalan sukses dalam 17 detik dan membuat branch `gh-pages`.
+- Mengaktifkan GitHub Pages (`source: gh-pages /`) via GitHub API dengan HTTPS enforced — wiki resmi live di `https://diyarayaaa.github.io/diyara-wiki/`.
+- **Pelajaran hari ini:** Saat pertama kali push `gh-pages` di repo baru lewat GitHub Actions, fitur GitHub Pages belum tentu otomatis menyala sendiri — mengaktifkannya sekali lewat `gh api -X POST repos/<owner>/<repo>/pages` memastikan halaman langsung tayang.
 
 ### 2026-12-17 00:15
 - Mengambil materi dari `diyarayaaa/panduan-hermes-9router-windows` (`index.html` & `README.md`) dan memigrasikannya ke format Markdown Material di `docs/ai-agent/setup-hermes-9router-windows.md`.
