@@ -32,7 +32,7 @@ Isinya bukan sekadar kumpulan link, tapi **catatan ilmu, tutorial, dan eksperime
 
     Setup AI agent lokal, router model AI, bot Telegram, sampai bikin aplikasi & otomasi kerja pakai AppSheet dan Apps Script.
 
-    - [:octicons-arrow-right-24: Setup Hermes + 9Router + Telegram](ai-agent/setup-hermes-9router-windows.md) *(Draft)*
+    - [:octicons-arrow-right-24: Setup Hermes + 9Router + Telegram](ai-agent/setup-hermes-9router-windows.md) :material-check-decagram:{ title="Verified" }
     - [:octicons-arrow-right-24: AppSheet + Spreadsheet + Apps Script](otomasi/appsheet-spreadsheet-apps-script.md) *(Draft)*
 
 -   :material-tools:{ .lg .middle } __Service PC & Laptop__

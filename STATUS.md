@@ -2,12 +2,18 @@
 
 ## Sekarang
 - **Project:** Diyara Wiki
-- **Fase:** 1 — Artikel pertama (siap mulai)
-- **Langkah terakhir:** Merapikan navigasi & tampilan beranda menjadi 3 kategori sementara (`AI & Otomasi`, `Service PC & Laptop`, `Kreasi Konten`) dengan Grid Cards, lulus `mkdocs build --strict`, dan di-commit ke Git lokal.
-- **Next action:** Migrasi artikel Hermes ke `docs/ai-agent/setup-hermes-9router-windows.md` (atau push fondasi Fase 0 ke GitHub jika pemilik ingin online-kan dulu).
+- **Fase:** 1 — Artikel pertama (migrasi selesai di lokal, tinggal push & deploy GitHub Pages)
+- **Langkah terakhir:** Migrasi lengkap artikel `Setup Hermes Agent + 9Router + Telegram (Windows)` dari repo `panduan-hermes-9router-windows` ke `docs/ai-agent/setup-hermes-9router-windows.md` (`status: verified`), sanitasi email pribadi sesuai aturan keamanan `AGENTS.md`, lulus `mkdocs build --strict`, dan commit lokal.
+- **Next action:** Cek tampilan artikel Hermes di browser lokal (`http://127.0.0.1:8000/diyara-wiki/ai-agent/setup-hermes-9router-windows/`), lalu buat/hubungkan repo GitHub `diyarayaaa/diyara-wiki`, push `main`, dan deploy ke GitHub Pages.
 - **Blocker:** —
 
 ## Log sesi
+
+### 2026-12-17 00:15
+- Mengambil materi dari `diyarayaaa/panduan-hermes-9router-windows` (`index.html` & `README.md`) dan memigrasikannya ke format Markdown Material di `docs/ai-agent/setup-hermes-9router-windows.md`.
+- Mengaktifkan dukungan diagram `mermaid` dan `pymdownx.tasklist` di `mkdocs.yml`, merapikan output panjang PowerShell ke blok lipat (`??? example`), mengubah sapaan ke `"kamu"` sesuai gaya bahasa `AGENTS.md`, serta menghapus alamat email pribadi agar sesuai aturan keamanan repo publik.
+- Mengubah status artikel pertama di beranda menjadi *Verified* (ikon centang), menjalankan `mkdocs build --strict` (lulus dalam 0.45 detik), dan commit `docs: migrasi panduan setup hermes 9router windows`.
+- **Pelajaran hari ini:** Memindahkan output terminal panjang ke blok *collapsible* (`??? example`) membuat panduan langkah-demi-langkah jauh lebih enak dibaca tanpa menghilangkan bukti output asli PowerShell.
 
 ### 2026-12-17 00:07
 - Menyederhanakan navigasi & beranda menjadi **3 kategori pilar**: `AI & Otomasi`, `Service PC & Laptop`, dan `Kreasi Konten`.
