@@ -1,0 +1,53 @@
+site_name: Diyara Wiki
+site_description: Catatan ilmu, tutorial, dan eksperimen Wandi Aditya Putra
+site_author: diyarayaaa
+site_url: https://diyarayaaa.github.io/diyara-wiki/
+
+theme:
+  name: material
+  language: id
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: orange
+      toggle:
+        icon: material/brightness-7
+        name: Mode gelap
+    - scheme: slate
+      primary: indigo
+      accent: orange
+      toggle:
+        icon: material/brightness-4
+        name: Mode terang
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.tabbed:
+      alternate_style: true
+  - toc:
+      permalink: true
+
+nav:
+  - Beranda: index.md
+  - AI & Agent:
+      - Setup Hermes + 9Router + Telegram: ai-agent/setup-hermes-9router-windows.md
+  - Konten:
+      - Video Shorts pakai AI Gratis: konten/video-short-ai-gratis.md
+  - Sistem Operasi:
+      - Install Ubuntu: os/install-ubuntu.md
+      - Install Windows: os/install-windows.md
+  - Otomasi:
+      - AppSheet + Spreadsheet + Apps Script: otomasi/appsheet-spreadsheet-apps-script.md
