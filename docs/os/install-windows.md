@@ -1,7 +1,7 @@
 ---
 title: "Cara Install Windows"
 description: "Panduan bersih install ulang Windows menggunakan ISO resmi, Rufus, pengaturan BIOS/UEFI, partisi disk, driver, hingga aktivasi legal."
-category: "Sistem Operasi"
+category: "Service PC & Laptop"
 tags:
   - windows
   - instalasi

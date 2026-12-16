@@ -3,11 +3,16 @@
 ## Sekarang
 - **Project:** Diyara Wiki
 - **Fase:** 1 — Artikel pertama (siap mulai)
-- **Langkah terakhir:** Fase 0 selesai — struktur repo `diyara-wiki` dibuat, `mkdocs-material` terpasang di `.venv` (Python 3.11.16), `mkdocs build --strict` lulus tanpa error, `mkdocs serve` aktif di `http://127.0.0.1:8000` (`http://127.0.0.1:8000/diyara-wiki/`), dan Git lokal sudah diinisialisasi (`chore: bootstrap diyara wiki`).
-- **Next action:** Migrasi artikel Hermes ke `docs/ai-agent/setup-hermes-9router-windows.md`, cek `mkdocs build --strict`, lalu siapkan remote GitHub & push setelah dicek pemilik.
+- **Langkah terakhir:** Merapikan navigasi & tampilan beranda menjadi 3 kategori sementara (`AI & Otomasi`, `Service PC & Laptop`, `Kreasi Konten`) dengan Grid Cards, lulus `mkdocs build --strict`, dan di-commit ke Git lokal.
+- **Next action:** Migrasi artikel Hermes ke `docs/ai-agent/setup-hermes-9router-windows.md` (atau push fondasi Fase 0 ke GitHub jika pemilik ingin online-kan dulu).
 - **Blocker:** —
 
 ## Log sesi
+
+### 2026-12-17 00:07
+- Menyederhanakan navigasi & beranda menjadi **3 kategori pilar**: `AI & Otomasi`, `Service PC & Laptop`, dan `Kreasi Konten`.
+- Menyesuaikan frontmatter `category` di 5 artikel placeholder dan memverifikasi semua ikon Material/Octicons ter-render jadi SVG (`mkdocs build --strict` lulus dalam 0.42 detik).
+- **Pelajaran hari ini:** `pymdownx.emoji` tidak selalu melempar error di `--strict` kalau kode ikon salah ketik, jadi perlu dicek di HTML hasil build agar tidak ada teks `:material-...:` mentah yang lolos.
 
 ### 2026-12-16 23:50
 - Menyalin `AGENTS.md`, `BLUEPRINT.md`, dan `STATUS.md` dari `diyara-wiki-starter` ke `E:\Project Wiki\diyara-wiki`.

@@ -31,10 +31,15 @@ plugins:
 
 markdown_extensions:
   - admonition
+  - attr_list
+  - md_in_html
   - pymdownx.details
   - pymdownx.superfences
   - pymdownx.highlight:
       anchor_linenums: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
   - pymdownx.tabbed:
       alternate_style: true
   - toc:
@@ -42,12 +47,11 @@ markdown_extensions:
 
 nav:
   - Beranda: index.md
-  - AI & Agent:
+  - AI & Otomasi:
       - Setup Hermes + 9Router + Telegram: ai-agent/setup-hermes-9router-windows.md
-  - Konten:
-      - Video Shorts pakai AI Gratis: konten/video-short-ai-gratis.md
-  - Sistem Operasi:
-      - Install Ubuntu: os/install-ubuntu.md
-      - Install Windows: os/install-windows.md
-  - Otomasi:
       - AppSheet + Spreadsheet + Apps Script: otomasi/appsheet-spreadsheet-apps-script.md
+  - Service PC & Laptop:
+      - Install Windows: os/install-windows.md
+      - Install Ubuntu: os/install-ubuntu.md
+  - Kreasi Konten:
+      - Video Shorts pakai AI Gratis: konten/video-short-ai-gratis.md

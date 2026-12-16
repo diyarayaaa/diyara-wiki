@@ -1,7 +1,7 @@
 ---
 title: "Bikin Video Shorts pakai AI Gratis"
 description: "Alur produksi video vertikal 9:16 dari ide, script, voiceover, visual, subtitle, sampai render menggunakan tools AI gratis."
-category: "Konten"
+category: "Kreasi Konten"
 tags:
   - shorts
   - video

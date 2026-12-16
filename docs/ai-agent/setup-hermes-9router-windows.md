@@ -1,7 +1,7 @@
 ---
 title: "Setup Hermes Agent + 9Router + Telegram (Windows)"
 description: "Panduan menjalankan Hermes Agent di Windows yang terhubung ke 9Router dan bot Telegram."
-category: "AI & Agent"
+category: "AI & Otomasi"
 tags:
   - hermes
   - 9router

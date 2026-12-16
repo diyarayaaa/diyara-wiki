@@ -1,7 +1,7 @@
 ---
 title: "Cara Install Ubuntu"
 description: "Panduan install Ubuntu mulai dari bikin bootable USB, pengaturan BIOS/UEFI, partisi dual boot atau full install, sampai setup driver."
-category: "Sistem Operasi"
+category: "Service PC & Laptop"
 tags:
   - ubuntu
   - linux

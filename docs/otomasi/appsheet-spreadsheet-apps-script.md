@@ -1,7 +1,7 @@
 ---
 title: "Bikin Aplikasi pakai AppSheet + Spreadsheet + Apps Script"
 description: "Panduan membuat aplikasi internal sederhana berbasis Google Sheets, AppSheet, dan otomasi Google Apps Script."
-category: "Otomasi"
+category: "AI & Otomasi"
 tags:
   - appsheet
   - spreadsheet
